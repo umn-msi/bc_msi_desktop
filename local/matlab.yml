@@ -1,0 +1,10 @@
+---
+title: MATLAB
+description: |
+  This app will launch a [MATLAB] GUI in an XFCE desktop session.
+
+  [MATLAB]: https://www.mathworks.com/products/matlab.html
+subcategory: GUIs
+icon: /public/app_icons/matlab.png
+attributes:
+  app_name: matlab

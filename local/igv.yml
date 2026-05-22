@@ -1,0 +1,10 @@
+---
+title: IGV
+description: |
+  This app will launch [IGV] in an XFCE desktop session.
+
+  [IGV]: https://software.broadinstitute.org/software/igv/
+subcategory: GUIs
+icon: /public/app_icons/igv.png
+attributes:
+  app_name: igv

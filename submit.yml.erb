@@ -1,0 +1,3 @@
+<%= MSI::SubmitHandler.from_binding(binding) do |h|
+  h.batch_connect['template'] = 'vnc'
+end.render %>

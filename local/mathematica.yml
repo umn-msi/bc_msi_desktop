@@ -1,0 +1,11 @@
+---
+title: Mathematica
+description: |
+  This app will launch a [Mathematica] GUI in an XFCE desktop session.
+  You will need to provide a license, MSI does not maintain a group license for Mathematica.
+
+  [Mathematica]: https://www.wolfram.com/mathematica/
+subcategory: IDEs
+icon: /public/app_icons/mathematica.png
+attributes:
+  app_name: mathematica

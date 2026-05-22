@@ -1,0 +1,25 @@
+<%
+attributes = {
+  desktop: {
+    priority: 1,
+    value: 'xfce',
+    fixed: true,
+  },
+  bc_vnc_idle: {
+    priority: 2,
+    value: '0',
+    fixed: true,
+  },
+  bc_vnc_resolution: {
+    priority: 970,
+    required: true,
+  },
+  app_name: {
+    priority: 999,
+    widget: 'hidden_field',
+    value: '',
+  },
+}
+%>
+<%= MSI::FormBuilder.new(attributes: attributes, include_custom_environment_controls: true).render %>
+

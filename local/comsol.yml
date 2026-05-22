@@ -1,0 +1,10 @@
+---
+title: COMSOL Multiphysics
+description: |
+  This app will launch a [COMSOL Multiphysics] GUI in an XFCE desktop session.
+
+  [COMSOL Multiphysics]: https://www.comsol.com
+subcategory: IDEs
+icon: /public/app_icons/comsol.png
+attributes:
+  app_name: comsol

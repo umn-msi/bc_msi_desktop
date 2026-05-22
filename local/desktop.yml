@@ -1,0 +1,7 @@
+---
+title: Desktop
+description: |
+  This app will launch a XFCE interactive desktop on one or more compute nodes.
+  This is analogous to an interactive batch job.
+subcategory: Desktops
+icon: fa://desktop

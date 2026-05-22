@@ -1,0 +1,35 @@
+<%- 
+  ctx = user_context
+  if ctx['resources'] == 'custom'
+    partition = ctx['partitions'] == 'custom' ? ctx['custom_partitions'] : ctx['partitions']
+    nodes     = ctx['nodes']
+    ntasks    = ctx['ntasks']
+    mem       = ctx['memory']
+    scratch   = ctx['scratch']
+    gpus      = ctx['gpus'].to_i
+  else
+    m = ctx['resources'].to_s.match(/([\.\w\-]+):(\d+):(\d+):(\d+):(\d+):(\d+)/)
+    partition, nodes, ntasks, mem, scratch = m[1], m[2], m[3], m[4], m[5] if m
+    gpus = m ? m[6].to_i : 0
+  end
+  gpu_model = MSI.resolve_gpu_model_from_context(partition, ctx)
+  time_str  = MSI.format_time_limit(ctx['num_hours'], ctx['custom_time'])
+-%>
+**Partition:** <%= partition %> | **Nodes:** <%= nodes %> | **Cores/Node:** <%= ntasks %> | **Memory:** <%= mem %> MiB  
+<%- if scratch.to_s != '' && scratch.to_i > 0 -%>
+**Local Scratch:** <%= scratch %> MiB  
+<%- end -%>
+<%- if gpus > 0 -%>
+**GPUs:** <%= gpus %><%= gpu_model ? " (#{gpu_model})" : '' %>  
+<%- end -%>
+**Time Limit:** <%= time_str %>
+<%- if ctx['account'].to_s != '' -%>
+ | **Account:** <%= ctx['account'] %>
+<%- end -%>
+
+---
+
+**Resolution:** <%= ctx['bc_vnc_resolution'] %>
+<%- if ctx['customize'] == '1' && ctx['custom_environment'].to_s.strip != '' -%>
+ | **Custom Environment Provided**
+<%- end -%>

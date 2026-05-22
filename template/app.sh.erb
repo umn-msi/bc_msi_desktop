@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+# Launched by desktops/xfce.sh after the desktop starts.
+# For specialized desktop apps, source the appropriate launch script.
+<%- app = context.app_name.to_s.strip -%>
+<%- unless app.empty? -%>
+source "<%= session.staged_root.join("app_scripts", app) %>.sh"
+<%- end -%>

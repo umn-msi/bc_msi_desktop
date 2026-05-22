@@ -1,0 +1,10 @@
+---
+title: ANSYS Workbench
+description: |
+  This app will launch an [ANSYS Workbench] GUI in an XFCE desktop session.
+
+  [ANSYS Workbench]: https://www.ansys.com/
+subcategory: GUIs
+icon: /public/app_icons/ansys_workbench.png
+attributes:
+  app_name: ansys_workbench

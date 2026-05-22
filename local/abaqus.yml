@@ -1,0 +1,10 @@
+---
+title: Abaqus
+description: |
+  This app will launch an [Abaqus] GUI in an XFCE desktop session.
+
+  [Abaqus]: https://www.3ds.com/products-services/simulia/products/abaqus
+subcategory: IDEs
+icon: /public/app_icons/abaqus.png
+attributes:
+  app_name: abaqus

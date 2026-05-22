@@ -1,0 +1,48 @@
+---
+title: Persistent Desktop
+description: |
+  This app will launch a XFCE persistent desktop.
+  It will have 2 cores and 4GB of memory and run until the next maintenance period.
+  This is analogous to NX.
+subcategory: Desktops
+icon: fas://infinity
+attributes:
+  resources:
+    value: interactive-desktop:1:2:4096:4096:0
+    fixed: true
+    options:
+      - - Interactive Desktop - 2 cores, 4 GB, 4 GB local scratch
+        - interactive-desktop:1:2:4096:4096:0
+        - data-hide-partitions: true
+          data-hide-nodes: true
+          data-hide-ntasks: true
+          data-hide-memory: true
+          data-hide-scratch: true
+          data-hide-gpus: true
+          data-hide-gpu-model-interactive: true
+          data-hide-gpu-model-other: true
+          data-hide-gpu-model-custom: true
+          data-hide-custom-partitions: true
+          data-hide-cuda-version: true
+  partitions:
+    value: interactive-desktop
+    fixed: true
+    widget: hidden_field
+  nodes:
+    value: 1
+    fixed: true
+    widget: hidden_field
+  ntasks:
+    value: 2
+    fixed: true
+    widget: hidden_field
+  memory:
+    value: 4096
+    fixed: true
+    widget: hidden_field
+  scratch:
+    value: 4096
+    fixed: true
+    widget: hidden_field
+  num_hours:
+    value: -1

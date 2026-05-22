@@ -1,0 +1,10 @@
+---
+title: IDL
+description: |
+  This app will launch an [IDL] GUI in an XFCE desktop session.
+
+  [IDL]: https://www.l3harrisgeospatial.com/Software-Technology/IDL
+subcategory: IDEs
+icon: /public/app_icons/idl.png
+attributes:
+  app_name: idl
