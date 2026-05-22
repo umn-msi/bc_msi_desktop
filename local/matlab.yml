@@ -5,6 +5,6 @@ description: |
 
   [MATLAB]: https://www.mathworks.com/products/matlab.html
 subcategory: GUIs
-icon: /public/app_icons/matlab.png
+icon: /public/icon_matlab.png
 attributes:
   app_name: matlab

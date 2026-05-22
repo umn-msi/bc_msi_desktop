@@ -5,6 +5,6 @@ description: |
 
   [COMSOL Multiphysics]: https://www.comsol.com
 subcategory: IDEs
-icon: /public/app_icons/comsol.png
+icon: /public/icon_comsol.png
 attributes:
   app_name: comsol

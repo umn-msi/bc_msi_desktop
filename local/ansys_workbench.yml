@@ -5,6 +5,6 @@ description: |
 
   [ANSYS Workbench]: https://www.ansys.com/
 subcategory: GUIs
-icon: /public/app_icons/ansys_workbench.png
+icon: /public/icon_ansys_workbench.png
 attributes:
   app_name: ansys_workbench

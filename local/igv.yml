@@ -5,6 +5,6 @@ description: |
 
   [IGV]: https://software.broadinstitute.org/software/igv/
 subcategory: GUIs
-icon: /public/app_icons/igv.png
+icon: /public/icon_igv.png
 attributes:
   app_name: igv
